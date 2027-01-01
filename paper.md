@@ -35,7 +35,7 @@ I wrote this with an AI assistant. The grammar and the experience are mine. The 
 
 ## The grammar
 
-The grammar adds the missing piece with one mark: parentheses around the name of a folder that holds _kinds_ of something. Parentheses are one way to write it. Another comes [later](#notation).
+I call it a path grammar, because paths built by these rules can be read as sentences. The grammar adds the missing piece with one mark: parentheses around the name of a folder that holds _kinds_ of something. Parentheses are one way to write it. Another comes [later](#notation).
 
 ```text
 user/
